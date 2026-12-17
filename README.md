@@ -1,3 +1,12 @@
+<p align="center"><img src="assets/banner.png" alt="random-entry-benchmark" width="100%"></p>
+
+<p align="center">
+<a href="https://nautlabs.io"><img alt="nautlabs.io" src="https://img.shields.io/badge/nautlabs.io-E2B24C?style=flat-square"></a>
+<a href="https://x.com/NautLabsiO"><img alt="@NautLabsiO" src="https://img.shields.io/badge/@NautLabsiO-000000?style=flat-square&logo=x"></a>
+<a href="https://www.tradingview.com/script/kxzsL7If-nLabs-Random-Entry-Benchmark/"><img alt="TradingView" src="https://img.shields.io/badge/TradingView-open%20source-13213F?style=flat-square"></a>
+<img alt="licence" src="https://img.shields.io/badge/licence-MPL--2.0-13213F?style=flat-square">
+</p>
+
 # nLabs Random Entry Benchmark (TradingView, Pine Script v6)
 
 **How much of a strategy's result could luck produce on this chart?**
@@ -30,4 +39,4 @@ Results on past bars are hypothetical and do not predict future results. Nothing
 
 **CFTC Rule 4.41.** Hypothetical or simulated performance results have certain inherent limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown.
 
-Mozilla Public License 2.0 · Naut Labs LLC · [nautlabs.io](https://nautlabs.io) · [@NautLabsiO](https://x.com/NautLabsiO)
+Mozilla Public License 2.0 · Naut Labs LLC · [nautlabs.io](https://nautlabs.io) · [@NautLabsiO](https://x.com/NautLabsiO) · [OKO terminal](https://okoterminal.com)
